@@ -1,8 +1,8 @@
-const fs = require("fs");
+import fs from "fs";
 const arquivoLivros = "livros.json";
 
 async function lerTodosLivros() {
-  const livros = await (fs.readFileSync(arquivoLivros, 'utf-8'));
+  const livros = await fs.readFileSync(arquivoLivros, "utf-8");
   return JSON.parse(livros);
 }
 
@@ -38,7 +38,7 @@ async function deletaLivro(id) {
   // fs.writeFileSync(arquivoLivros, JSON.stringify(livrosAtuais, null, 2));
 }
 
-module.exports = {
+export {
   lerTodosLivros,
   getLivroPorId,
   insereLivro,
