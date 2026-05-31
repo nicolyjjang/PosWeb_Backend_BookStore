@@ -1,30 +1,24 @@
-const { Router } = require("express");
-const {
+import { Router } from "express";
+import {
   getLivros,
   getLivro,
+  getLivroTitulo,
+  getLivroGenero,
+  getLivroEditora,
   postLivro,
   patchLivro,
   deleteLivro,
-} = require("../controller/livros");
+} from "../controller/livros_controller.js";
 
 const router = Router();
 
 router.get("/", getLivros);
 router.get("/:id", getLivro); // Singular - para pegar um livro específico
+router.get("/titulo/:titulo", getLivroTitulo);
+router.get("/genero/:genero", getLivroGenero);
+router.get("/editora/:editora", getLivroEditora);
 router.post("/", postLivro);
 router.patch("/:id", patchLivro);
 router.delete("/:id", deleteLivro);
 
-router.post("/", (req, res) => {
-  res.send("Você fez uma requisição do tipo POST.");
-});
-
-router.patch("/", (req, res) => {
-  res.send("Você fez uma requisição do tipo PATCH.");
-});
-
-router.delete("/", (req, res) => {
-  res.send("Você fez uma requisição do tipo DELETE.");
-});
-
-module.exports = router;
+export default router;
