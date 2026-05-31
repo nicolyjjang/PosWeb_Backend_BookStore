@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "nome": "Rocco",
+    "pais": "Brasil",
+    "anoFundacao": 1975
+  },
+  {
+    "id": 2,
+    "nome": "HarperCollins Brasil",
+    "pais": "Brasil",
+    "anoFundacao": 2012
+  },
+  {
+    "id": 3,
+    "nome": "HarperTeen",
+    "pais": "Estados Unidos",
+    "anoFundacao": 2007
+  },
+  {
+    "id": 4,
+    "nome": "Leya",
+    "pais": "Brasil",
+    "anoFundacao": 2008
+  },
+  {
+    "id": 5,
+    "nome": "Arqueiro",
+    "pais": "Brasil",
+    "anoFundacao": 2007
+  },
+  {
+    "id": 6,
+    "nome": "Aleph",
+    "pais": "Brasil",
+    "anoFundacao": 1976
+  },
+  {
+    "id": 7,
+    "nome": "Saída de Emergência",
+    "pais": "Brasil",
+    "anoFundacao": 2005
+  },
+  {
+    "id": 8,
+    "nome": "Seguinte",
+    "pais": "Brasil",
+    "anoFundacao": 2012
+  },
+  {
+    "id": 9,
+    "nome": "Galera Record",
+    "pais": "Brasil",
+    "anoFundacao": 2008
+  },
+  {
+    "id": 10,
+    "nome": "Intrínseca",
+    "pais": "Brasil",
+    "anoFundacao": 2007
+  },
+  {
+    "id": 11,
+    "nome": "Sextante",
+    "pais": "Brasil",
+    "anoFundacao": 1998
+  },
+  {
+    "id": 12,
+    "nome": "Bertrand Brasil",
+    "pais": "Brasil",
+    "anoFundacao": 1986
+  },
+  {
+    "id": 13,
+    "nome": "Record",
+    "pais": "Brasil",
+    "anoFundacao": 1942
+  },
+  {
+    "id": 14,
+    "nome": "Companhia das Letras",
+    "pais": "Brasil",
+    "anoFundacao": 1986
+  },
+  {
+    "id": 15,
+    "nome": "Penguin-Companhia",
+    "pais": "Brasil",
+    "anoFundacao": 2012
+  },
+  {
+    "id": 16,
+    "nome": "WMF Martins Fontes",
+    "pais": "Brasil",
+    "anoFundacao": 1942
+  },
+  {
+    "id": 17,
+    "nome": "Galera",
+    "pais": "Brasil",
+    "anoFundacao": 2008
+  },
+  {
+    "id": 18,
+    "nome": "Suma",
+    "pais": "Brasil",
+    "anoFundacao": 2008
+  }
+]

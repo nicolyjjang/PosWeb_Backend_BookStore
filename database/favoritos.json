@@ -1,0 +1,682 @@
+[
+  {
+    "id": "1",
+    "titulo": "Harry Potter e o Cálice de Fogo",
+    "autor": "J.K. Rowling",
+    "editora": "Rocco",
+    "ano_publicacao": 2001,
+    "preco": 59.90,
+    "paginas": 585,
+    "genero": "Fantasia"
+  },
+  {
+    "id": "2",
+    "titulo": "O Senhor dos Anéis",
+    "autor": "J.R.R. Tolkien",
+    "editora": "HarperCollins Brasil",
+    "ano_publicacao": 2001,
+    "preco": 149.90,
+    "paginas": 1200,
+    "genero": "Fantasia"
+  },
+  {
+    "id": "3",
+    "titulo": "O Hobbit",
+    "autor": "J.R.R. Tolkien",
+    "editora": "HarperCollins Brasil",
+    "ano_publicacao": 2014,
+    "preco": 59.90,
+    "paginas": 336,
+    "genero": "Fantasia"
+  },
+  {
+    "id": "4",
+    "titulo": "The Siren",
+    "autor": "Kiera Cass",
+    "editora": "HarperTeen",
+    "ano_publicacao": 2016,
+    "preco": 45.90,
+    "paginas": 327,
+    "genero": "Fantasia Romântica"
+  },
+  {
+    "id": "5",
+    "titulo": "Harry Potter e a Pedra Filosofal",
+    "autor": "J.K. Rowling",
+    "editora": "Rocco",
+    "ano_publicacao": 2000,
+    "preco": 49.90,
+    "paginas": 264,
+    "genero": "Fantasia"
+  },
+  {
+    "id": "6",
+    "titulo": "Harry Potter e a Câmara Secreta",
+    "autor": "J.K. Rowling",
+    "editora": "Rocco",
+    "ano_publicacao": 2000,
+    "preco": 49.90,
+    "paginas": 288,
+    "genero": "Fantasia"
+  },
+  {
+    "id": "7",
+    "titulo": "Harry Potter e o Prisioneiro de Azkaban",
+    "autor": "J.K. Rowling",
+    "editora": "Rocco",
+    "ano_publicacao": 2000,
+    "preco": 54.90,
+    "paginas": 360,
+    "genero": "Fantasia"
+  },
+  {
+    "id": "8",
+    "titulo": "Harry Potter e a Ordem da Fênix",
+    "autor": "J.K. Rowling",
+    "editora": "Rocco",
+    "ano_publicacao": 2003,
+    "preco": 79.90,
+    "paginas": 704,
+    "genero": "Fantasia"
+  },
+  {
+    "id": "9",
+    "titulo": "Harry Potter e o Enigma do Príncipe",
+    "autor": "J.K. Rowling",
+    "editora": "Rocco",
+    "ano_publicacao": 2005,
+    "preco": 69.90,
+    "paginas": 590,
+    "genero": "Fantasia"
+  },
+  {
+    "id": "10",
+    "titulo": "Harry Potter e as Relíquias da Morte",
+    "autor": "J.K. Rowling",
+    "editora": "Rocco",
+    "ano_publicacao": 2007,
+    "preco": 74.90,
+    "paginas": 630,
+    "genero": "Fantasia"
+  },
+  {
+    "id": "11",
+    "titulo": "A Guerra dos Tronos",
+    "autor": "George R.R. Martin",
+    "editora": "Leya",
+    "ano_publicacao": 2010,
+    "preco": 89.90,
+    "paginas": 832,
+    "genero": "Fantasia"
+  },
+  {
+    "id": "12",
+    "titulo": "A Fúria dos Reis",
+    "autor": "George R.R. Martin",
+    "editora": "Leya",
+    "ano_publicacao": 2011,
+    "preco": 89.90,
+    "paginas": 912,
+    "genero": "Fantasia"
+  },
+  {
+    "id": "13",
+    "titulo": "A Tormenta de Espadas",
+    "autor": "George R.R. Martin",
+    "editora": "Leya",
+    "ano_publicacao": 2012,
+    "preco": 99.90,
+    "paginas": 1024,
+    "genero": "Fantasia"
+  },
+  {
+    "id": "14",
+    "titulo": "O Nome do Vento",
+    "autor": "Patrick Rothfuss",
+    "editora": "Arqueiro",
+    "ano_publicacao": 2012,
+    "preco": 79.90,
+    "paginas": 662,
+    "genero": "Fantasia"
+  },
+  {
+    "id": "15",
+    "titulo": "O Temor do Sábio",
+    "autor": "Patrick Rothfuss",
+    "editora": "Arqueiro",
+    "ano_publicacao": 2013,
+    "preco": 89.90,
+    "paginas": 994,
+    "genero": "Fantasia"
+  },
+  {
+    "id": "16",
+    "titulo": "O Assassino de Reis",
+    "autor": "Robin Hobb",
+    "editora": "Aleph",
+    "ano_publicacao": 2015,
+    "preco": 69.90,
+    "paginas": 560,
+    "genero": "Fantasia"
+  },
+  {
+    "id": "17",
+    "titulo": "A Lâmina Imortal",
+    "autor": "Joe Abercrombie",
+    "editora": "Saída de Emergência",
+    "ano_publicacao": 2011,
+    "preco": 74.90,
+    "paginas": 597,
+    "genero": "Fantasia"
+  },
+  {
+    "id": "18",
+    "titulo": "Filhos do Sangue e do Osso",
+    "autor": "Tomi Adeyemi",
+    "editora": "Seguinte",
+    "ano_publicacao": 2018,
+    "preco": 54.90,
+    "paginas": 448,
+    "genero": "Fantasia"
+  },
+  {
+    "id": "19",
+    "titulo": "A Rainha dos Dragões",
+    "autor": "Robin Hobb",
+    "editora": "Aleph",
+    "ano_publicacao": 2016,
+    "preco": 74.90,
+    "paginas": 668,
+    "genero": "Fantasia"
+  },
+  {
+    "id": "20",
+    "titulo": "O Caminho dos Reis",
+    "autor": "Brandon Sanderson",
+    "editora": "Galera Record",
+    "ano_publicacao": 2017,
+    "preco": 99.90,
+    "paginas": 1008,
+    "genero": "Fantasia"
+  },
+  {
+    "id": "21",
+    "titulo": "Palavras de Radiance",
+    "autor": "Brandon Sanderson",
+    "editora": "Galera Record",
+    "ano_publicacao": 2018,
+    "preco": 109.90,
+    "paginas": 1088,
+    "genero": "Fantasia"
+  },
+  {
+    "id": "22",
+    "titulo": "O Herói das Eras",
+    "autor": "Brandon Sanderson",
+    "editora": "Galera Record",
+    "ano_publicacao": 2015,
+    "preco": 89.90,
+    "paginas": 748,
+    "genero": "Fantasia"
+  },
+  {
+    "id": "23",
+    "titulo": "As Brumas do Império",
+    "autor": "Brandon Sanderson",
+    "editora": "Galera Record",
+    "ano_publicacao": 2013,
+    "preco": 79.90,
+    "paginas": 643,
+    "genero": "Fantasia"
+  },
+  {
+    "id": "24",
+    "titulo": "O Poço da Ascensão",
+    "autor": "Brandon Sanderson",
+    "editora": "Galera Record",
+    "ano_publicacao": 2014,
+    "preco": 84.90,
+    "paginas": 720,
+    "genero": "Fantasia"
+  },
+  {
+    "id": "25",
+    "titulo": "A Luz que Não Podemos Ver",
+    "autor": "Anthony Doerr",
+    "editora": "Intrínseca",
+    "ano_publicacao": 2015,
+    "preco": 64.90,
+    "paginas": 544,
+    "genero": "Ficção Histórica"
+  },
+  {
+    "id": "26",
+    "titulo": "O Código Da Vinci",
+    "autor": "Dan Brown",
+    "editora": "Sextante",
+    "ano_publicacao": 2004,
+    "preco": 59.90,
+    "paginas": 489,
+    "genero": "Thriller"
+  },
+  {
+    "id": "27",
+    "titulo": "Inferno",
+    "autor": "Dan Brown",
+    "editora": "Sextante",
+    "ano_publicacao": 2013,
+    "preco": 54.90,
+    "paginas": 480,
+    "genero": "Thriller"
+  },
+  {
+    "id": "28",
+    "titulo": "Anjos e Demônios",
+    "autor": "Dan Brown",
+    "editora": "Sextante",
+    "ano_publicacao": 2004,
+    "preco": 54.90,
+    "paginas": 468,
+    "genero": "Thriller"
+  },
+  {
+    "id": "29",
+    "titulo": "O Silêncio dos Inocentes",
+    "autor": "Thomas Harris",
+    "editora": "Bertrand Brasil",
+    "ano_publicacao": 1991,
+    "preco": 49.90,
+    "paginas": 368,
+    "genero": "Thriller"
+  },
+  {
+    "id": "30",
+    "titulo": "A Garota no Trem",
+    "autor": "Paula Hawkins",
+    "editora": "Record",
+    "ano_publicacao": 2015,
+    "preco": 49.90,
+    "paginas": 368,
+    "genero": "Thriller"
+  },
+  {
+    "id": "31",
+    "titulo": "Jogos Vorazes",
+    "autor": "Suzanne Collins",
+    "editora": "Rocco",
+    "ano_publicacao": 2010,
+    "preco": 49.90,
+    "paginas": 400,
+    "genero": "Distopia"
+  },
+  {
+    "id": "32",
+    "titulo": "Em Chamas",
+    "autor": "Suzanne Collins",
+    "editora": "Rocco",
+    "ano_publicacao": 2011,
+    "preco": 49.90,
+    "paginas": 400,
+    "genero": "Distopia"
+  },
+  {
+    "id": "33",
+    "titulo": "A Esperança",
+    "autor": "Suzanne Collins",
+    "editora": "Rocco",
+    "ano_publicacao": 2012,
+    "preco": 49.90,
+    "paginas": 390,
+    "genero": "Distopia"
+  },
+  {
+    "id": "34",
+    "titulo": "Divergente",
+    "autor": "Veronica Roth",
+    "editora": "Rocco",
+    "ano_publicacao": 2012,
+    "preco": 44.90,
+    "paginas": 496,
+    "genero": "Distopia"
+  },
+  {
+    "id": "35",
+    "titulo": "Insurgente",
+    "autor": "Veronica Roth",
+    "editora": "Rocco",
+    "ano_publicacao": 2013,
+    "preco": 44.90,
+    "paginas": 525,
+    "genero": "Distopia"
+  },
+  {
+    "id": "36",
+    "titulo": "1984",
+    "autor": "George Orwell",
+    "editora": "Companhia das Letras",
+    "ano_publicacao": 2009,
+    "preco": 49.90,
+    "paginas": 416,
+    "genero": "Distopia"
+  },
+  {
+    "id": "37",
+    "titulo": "O Conto da Aia",
+    "autor": "Margaret Atwood",
+    "editora": "Rocco",
+    "ano_publicacao": 2017,
+    "preco": 54.90,
+    "paginas": 368,
+    "genero": "Distopia"
+  },
+  {
+    "id": "38",
+    "titulo": "Duna",
+    "autor": "Frank Herbert",
+    "editora": "Aleph",
+    "ano_publicacao": 2017,
+    "preco": 79.90,
+    "paginas": 680,
+    "genero": "Ficção Científica"
+  },
+  {
+    "id": "39",
+    "titulo": "Fundação",
+    "autor": "Isaac Asimov",
+    "editora": "Aleph",
+    "ano_publicacao": 2014,
+    "preco": 59.90,
+    "paginas": 312,
+    "genero": "Ficção Científica"
+  },
+  {
+    "id": "40",
+    "titulo": "Neuromancer",
+    "autor": "William Gibson",
+    "editora": "Aleph",
+    "ano_publicacao": 2016,
+    "preco": 54.90,
+    "paginas": 318,
+    "genero": "Ficção Científica"
+  },
+  {
+    "id": "41",
+    "titulo": "O Guia do Mochileiro das Galáxias",
+    "autor": "Douglas Adams",
+    "editora": "Arqueiro",
+    "ano_publicacao": 2010,
+    "preco": 49.90,
+    "paginas": 208,
+    "genero": "Ficção Científica"
+  },
+  {
+    "id": "42",
+    "titulo": "O Marciano",
+    "autor": "Andy Weir",
+    "editora": "Intrínseca",
+    "ano_publicacao": 2015,
+    "preco": 54.90,
+    "paginas": 400,
+    "genero": "Ficção Científica"
+  },
+  {
+    "id": "43",
+    "titulo": "Projeto Hail Mary",
+    "autor": "Andy Weir",
+    "editora": "Intrínseca",
+    "ano_publicacao": 2021,
+    "preco": 64.90,
+    "paginas": 476,
+    "genero": "Ficção Científica"
+  },
+  {
+    "id": "44",
+    "titulo": "Ender's Game",
+    "autor": "Orson Scott Card",
+    "editora": "Aleph",
+    "ano_publicacao": 2014,
+    "preco": 59.90,
+    "paginas": 367,
+    "genero": "Ficção Científica"
+  },
+  {
+    "id": "45",
+    "titulo": "O Problema dos Três Corpos",
+    "autor": "Liu Cixin",
+    "editora": "Intrínseca",
+    "ano_publicacao": 2016,
+    "preco": 69.90,
+    "paginas": 400,
+    "genero": "Ficção Científica"
+  },
+  {
+    "id": "46",
+    "titulo": "Orgulho e Preconceito",
+    "autor": "Jane Austen",
+    "editora": "Penguin-Companhia",
+    "ano_publicacao": 2011,
+    "preco": 44.90,
+    "paginas": 424,
+    "genero": "Romance"
+  },
+  {
+    "id": "47",
+    "titulo": "A Culpa é das Estrelas",
+    "autor": "John Green",
+    "editora": "Intrínseca",
+    "ano_publicacao": 2013,
+    "preco": 44.90,
+    "paginas": 288,
+    "genero": "Romance"
+  },
+  {
+    "id": "48",
+    "titulo": "Me Chame pelo Seu Nome",
+    "autor": "André Aciman",
+    "editora": "Companhia das Letras",
+    "ano_publicacao": 2018,
+    "preco": 49.90,
+    "paginas": 240,
+    "genero": "Romance"
+  },
+  {
+    "id": "49",
+    "titulo": "O Morro dos Ventos Uivantes",
+    "autor": "Emily Brontë",
+    "editora": "Penguin-Companhia",
+    "ano_publicacao": 2013,
+    "preco": 44.90,
+    "paginas": 368,
+    "genero": "Romance"
+  },
+  {
+    "id": "50",
+    "titulo": "Ana Karenina",
+    "autor": "Lev Tolstói",
+    "editora": "Penguin-Companhia",
+    "ano_publicacao": 2012,
+    "preco": 79.90,
+    "paginas": 960,
+    "genero": "Romance"
+  },
+  {
+    "id": "51",
+    "titulo": "Crônicas de Nárnia",
+    "autor": "C.S. Lewis",
+    "editora": "WMF Martins Fontes",
+    "ano_publicacao": 2009,
+    "preco": 99.90,
+    "paginas": 767,
+    "genero": "Fantasia"
+  },
+  {
+    "id": "52",
+    "titulo": "A Roda do Tempo: O Olho do Mundo",
+    "autor": "Robert Jordan",
+    "editora": "Galera Record",
+    "ano_publicacao": 2019,
+    "preco": 89.90,
+    "paginas": 814,
+    "genero": "Fantasia"
+  },
+  {
+    "id": "53",
+    "titulo": "Eragon",
+    "autor": "Christopher Paolini",
+    "editora": "Rocco",
+    "ano_publicacao": 2006,
+    "preco": 59.90,
+    "paginas": 528,
+    "genero": "Fantasia"
+  },
+  {
+    "id": "54",
+    "titulo": "Eldest",
+    "autor": "Christopher Paolini",
+    "editora": "Rocco",
+    "ano_publicacao": 2007,
+    "preco": 64.90,
+    "paginas": 678,
+    "genero": "Fantasia"
+  },
+  {
+    "id": "55",
+    "titulo": "Uma Corte de Rosas e Espinhos",
+    "autor": "Sarah J. Maas",
+    "editora": "Galera",
+    "ano_publicacao": 2021,
+    "preco": 69.90,
+    "paginas": 448,
+    "genero": "Fantasia Romântica"
+  },
+  {
+    "id": "56",
+    "titulo": "Uma Corte de Névoa e Fúria",
+    "autor": "Sarah J. Maas",
+    "editora": "Galera",
+    "ano_publicacao": 2022,
+    "preco": 74.90,
+    "paginas": 624,
+    "genero": "Fantasia Romântica"
+  },
+  {
+    "id": "57",
+    "titulo": "Trono de Vidro",
+    "autor": "Sarah J. Maas",
+    "editora": "Galera",
+    "ano_publicacao": 2020,
+    "preco": 64.90,
+    "paginas": 432,
+    "genero": "Fantasia"
+  },
+  {
+    "id": "58",
+    "titulo": "O Mapa da Floresta Sombria",
+    "autor": "Naomi Novik",
+    "editora": "Arqueiro",
+    "ano_publicacao": 2016,
+    "preco": 59.90,
+    "paginas": 480,
+    "genero": "Fantasia"
+  },
+  {
+    "id": "59",
+    "titulo": "Dracula",
+    "autor": "Bram Stoker",
+    "editora": "Penguin-Companhia",
+    "ano_publicacao": 2014,
+    "preco": 39.90,
+    "paginas": 488,
+    "genero": "Terror"
+  },
+  {
+    "id": "60",
+    "titulo": "It: A Coisa",
+    "autor": "Stephen King",
+    "editora": "Suma",
+    "ano_publicacao": 2014,
+    "preco": 89.90,
+    "paginas": 1232,
+    "genero": "Terror"
+  },
+  {
+    "id": "61",
+    "titulo": "O Iluminado",
+    "autor": "Stephen King",
+    "editora": "Suma",
+    "ano_publicacao": 2013,
+    "preco": 59.90,
+    "paginas": 592,
+    "genero": "Terror"
+  },
+  {
+    "id": "62",
+    "titulo": "A Casa das Folhas",
+    "autor": "Mark Z. Danielewski",
+    "editora": "Intrínseca",
+    "ano_publicacao": 2018,
+    "preco": 89.90,
+    "paginas": 736,
+    "genero": "Terror"
+  },
+  {
+    "id": "63",
+    "titulo": "Frankenstein",
+    "autor": "Mary Shelley",
+    "editora": "Penguin-Companhia",
+    "ano_publicacao": 2015,
+    "preco": 34.90,
+    "paginas": 280,
+    "genero": "Terror"
+  },
+  {
+    "id": "64",
+    "titulo": "A Sombra do Vento",
+    "autor": "Carlos Ruiz Zafón",
+    "editora": "Suma",
+    "ano_publicacao": 2004,
+    "preco": 64.90,
+    "paginas": 504,
+    "genero": "Ficção Histórica"
+  },
+  {
+    "id": "65",
+    "titulo": "O Nome da Rosa",
+    "autor": "Umberto Eco",
+    "editora": "Record",
+    "ano_publicacao": 2011,
+    "preco": 69.90,
+    "paginas": 560,
+    "genero": "Ficção Histórica"
+  },
+  {
+    "id": "66",
+    "titulo": "Pillares da Terra",
+    "autor": "Ken Follett",
+    "editora": "Record",
+    "ano_publicacao": 2010,
+    "preco": 89.90,
+    "paginas": 1008,
+    "genero": "Ficção Histórica"
+  },
+  {
+    "id": "67",
+    "titulo": "Outlander: A Cruz de Fogo",
+    "autor": "Diana Gabaldon",
+    "editora": "Arqueiro",
+    "ano_publicacao": 2015,
+    "preco": 79.90,
+    "paginas": 1008,
+    "genero": "Ficção Histórica"
+  },
+  {
+    "id": "68",
+    "titulo": "A Catedral do Mar",
+    "autor": "Ildefonso Falcones",
+    "editora": "Record",
+    "ano_publicacao": 2009,
+    "preco": 64.90,
+    "paginas": 672,
+    "genero": "Ficção Histórica"
+  }
+]

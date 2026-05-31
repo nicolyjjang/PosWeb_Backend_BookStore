@@ -1,0 +1,217 @@
+[
+  {
+    "id": 1,
+    "nome": "J.K. Rowling",
+    "nacionalidade": "Britânica"
+  },
+  {
+    "id": 2,
+    "nome": "J.R.R. Tolkien",
+    "nacionalidade": "Britânica"
+  },
+  {
+    "id": 3,
+    "nome": "Kiera Cass",
+    "nacionalidade": "Americana"
+  },
+  {
+    "id": 4,
+    "nome": "George R.R. Martin",
+    "nacionalidade": "Americano"
+  },
+  {
+    "id": 5,
+    "nome": "Patrick Rothfuss",
+    "nacionalidade": "Americano"
+  },
+  {
+    "id": 6,
+    "nome": "Robin Hobb",
+    "nacionalidade": "Americana"
+  },
+  {
+    "id": 7,
+    "nome": "Joe Abercrombie",
+    "nacionalidade": "Britânico"
+  },
+  {
+    "id": 8,
+    "nome": "Tomi Adeyemi",
+    "nacionalidade": "Americana"
+  },
+  {
+    "id": 9,
+    "nome": "Brandon Sanderson",
+    "nacionalidade": "Americano"
+  },
+  {
+    "id": 10,
+    "nome": "Anthony Doerr",
+    "nacionalidade": "Americano"
+  },
+  {
+    "id": 11,
+    "nome": "Dan Brown",
+    "nacionalidade": "Americano"
+  },
+  {
+    "id": 12,
+    "nome": "Thomas Harris",
+    "nacionalidade": "Americano"
+  },
+  {
+    "id": 13,
+    "nome": "Paula Hawkins",
+    "nacionalidade": "Britânica"
+  },
+  {
+    "id": 14,
+    "nome": "Suzanne Collins",
+    "nacionalidade": "Americana"
+  },
+  {
+    "id": 15,
+    "nome": "Veronica Roth",
+    "nacionalidade": "Americana"
+  },
+  {
+    "id": 16,
+    "nome": "George Orwell",
+    "nacionalidade": "Britânico"
+  },
+  {
+    "id": 17,
+    "nome": "Margaret Atwood",
+    "nacionalidade": "Canadense"
+  },
+  {
+    "id": 18,
+    "nome": "Frank Herbert",
+    "nacionalidade": "Americano"
+  },
+  {
+    "id": 19,
+    "nome": "Isaac Asimov",
+    "nacionalidade": "Americano"
+  },
+  {
+    "id": 20,
+    "nome": "William Gibson",
+    "nacionalidade": "Americano"
+  },
+  {
+    "id": 21,
+    "nome": "Douglas Adams",
+    "nacionalidade": "Britânico"
+  },
+  {
+    "id": 22,
+    "nome": "Andy Weir",
+    "nacionalidade": "Americano"
+  },
+  {
+    "id": 23,
+    "nome": "Orson Scott Card",
+    "nacionalidade": "Americano"
+  },
+  {
+    "id": 24,
+    "nome": "Liu Cixin",
+    "nacionalidade": "Chinês"
+  },
+  {
+    "id": 25,
+    "nome": "Jane Austen",
+    "nacionalidade": "Britânica"
+  },
+  {
+    "id": 26,
+    "nome": "John Green",
+    "nacionalidade": "Americano"
+  },
+  {
+    "id": 27,
+    "nome": "André Aciman",
+    "nacionalidade": "Americana"
+  },
+  {
+    "id": 28,
+    "nome": "Emily Brontë",
+    "nacionalidade": "Britânica"
+  },
+  {
+    "id": 29,
+    "nome": "Lev Tolstói",
+    "nacionalidade": "Russo"
+  },
+  {
+    "id": 30,
+    "nome": "C.S. Lewis",
+    "nacionalidade": "Britânico"
+  },
+  {
+    "id": 31,
+    "nome": "Robert Jordan",
+    "nacionalidade": "Americano"
+  },
+  {
+    "id": 32,
+    "nome": "Christopher Paolini",
+    "nacionalidade": "Americano"
+  },
+  {
+    "id": 33,
+    "nome": "Sarah J. Maas",
+    "nacionalidade": "Americana"
+  },
+  {
+    "id": 34,
+    "nome": "Naomi Novik",
+    "nacionalidade": "Americana"
+  },
+  {
+    "id": 35,
+    "nome": "Bram Stoker",
+    "nacionalidade": "Irlandês"
+  },
+  {
+    "id": 36,
+    "nome": "Stephen King",
+    "nacionalidade": "Americano"
+  },
+  {
+    "id": 37,
+    "nome": "Mark Z. Danielewski",
+    "nacionalidade": "Americano"
+  },
+  {
+    "id": 38,
+    "nome": "Mary Shelley",
+    "nacionalidade": "Britânica"
+  },
+  {
+    "id": 39,
+    "nome": "Carlos Ruiz Zafón",
+    "nacionalidade": "Espanhol"
+  },
+  {
+    "id": 40,
+    "nome": "Umberto Eco",
+    "nacionalidade": "Italiano"
+  },
+  {
+    "id": 41,
+    "nome": "Ken Follett",
+    "nacionalidade": "Britânico"
+  },
+  {
+    "id": 42,
+    "nome": "Diana Gabaldon",
+    "nacionalidade": "Americana"
+  },
+  {
+    "id": 43,
+    "nome": "Ildefonso Falcones",
+    "nacionalidade": "Espanhol"
+  }
+]
